@@ -1,0 +1,596 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #faf9f6;
+    color: #26352f;
+}
+
+
+.site-header {
+    min-height: 82px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 6%;
+    box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.06);
+    position: relative;
+    z-index: 10;
+}
+
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.brand:hover {
+    color: #b18a42;
+    text-decoration: none;
+}
+
+.brand img {
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #e5c77a;
+}
+
+.topnav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.topnav a {
+    color: #365b49;
+    text-align: center;
+    padding: 13px 12px;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.topnav a:hover {
+    background-color: #eaf0e9;
+    color: #183c2c;
+}
+
+.topnav a.active {
+    background-color: #244d3b;
+    color: white;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 55px auto;
+}
+
+#myCarousel {
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0px 18px 45px rgba(0, 0, 0, 0.18);
+    background-color: white;
+    border: 5px solid white;
+}
+
+.carousel-inner .item {
+    height: 490px;
+    background-color: #eeeeee;
+}
+
+.carousel-inner .item img {
+    width: 100%;
+    height: 490px;
+    object-fit: cover;
+    display: block;
+}
+
+.carousel-control.right {
+    background-image: none;
+    opacity: 0.85;
+}
+
+.carousel-control.left {
+    background-image: none;
+    opacity: 0.85;
+}
+
+.carousel-control:hover {
+    opacity: 1;
+}
+
+.carousel-indicators li {
+    border: 2px solid white;
+    width: 11px;
+    height: 11px;
+}
+
+.carousel-indicators .active {
+    background-color: #e5c77a;
+    border-color: #e5c77a;
+}
+
+.dropdown {
+    width: 85%;
+    margin: 50px auto;
+}
+
+.dropdown h1 {
+    text-align: center;
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.dropdown details {
+    background-color: white;
+    margin-bottom: 15px;
+    border: 1px solid #e5e0d5;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dropdown summary {
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 20px;
+    cursor: pointer;
+    background-color: white;
+}
+
+.dropdown .content {
+    padding: 10px 20px 20px 20px;
+    color: #26352f;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.explore {
+    width: 90%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.explore h1 {
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 36px;
+}
+
+.explore>p {
+    color: #65756a;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.continent-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.continent-card {
+    width: 30%;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.continent-card:hover {
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+.continent-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.continent-card h2 {
+    color: #214d3b;
+    font-family: Georgia, serif;
+    margin-top: 18px;
+}
+
+
+.continent-card p {
+    color: #65756a;
+    padding: 0px 15px;
+    line-height: 1.6;
+}
+
+.continent-card a {
+    display: inline-block;
+    background-color: #214d3b;
+    color: white;
+    padding: 10px 18px;
+    margin: 10px 0px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.continent-card a:hover {
+    background-color: #b18a42;
+    color: white;
+}
+
+.continent-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto 60px;
+}
+
+.continent-hero {
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #dce8df;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.continent-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.continent-hero-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 35px;
+    color: white;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
+}
+
+.continent-hero-text h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 35px 0 8px;
+}
+
+.continent-hero-text p {
+    font-size: 17px;
+    margin: 0;
+}
+
+.continent-intro {
+    text-align: center;
+    max-width: 850px;
+    margin: 50px auto;
+}
+
+.continent-intro h2,
+.destination-section h2,
+.facts-section h2 {
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.continent-intro p {
+    color: #65756a;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.destination-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.destination-card {
+    width: 31%;
+    min-width: 230px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.destination-card h3 {
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 18px 16px 8px;
+}
+
+.destination-card p {
+    color: #65756a;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 0 16px 18px;
+}
+
+.facts-section {
+    background-color: #edf2eb;
+    border-radius: 16px;
+    padding: 30px 35px;
+    margin-top: 55px;
+}
+
+.facts-section ul {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #365b49;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.back-home {
+    text-align: center;
+    margin: 40px 0 10px;
+}
+
+.back-home a {
+    display: inline-block;
+    background-color: #214d3b;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-home a:hover {
+    background-color: #b18a42;
+    color: white;
+    text-decoration: none;
+}
+
+.trending {
+    width: 90%;
+    max-width: 1250px;
+    margin: 55px auto;
+    text-align: center;
+}
+
+.trending h1 {
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.trending-intro {
+    color: #65756a;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.trending-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.trending-card {
+    width: 30%;
+    min-width: 250px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.trending-card:hover {
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.16);
+}
+
+.trending-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.trending-info {
+    padding: 18px;
+}
+
+.trending-info span {
+    display: inline-block;
+    color: #9a7838;
+    background-color: #f8f0dc;
+    padding: 6px 9px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.trending-info h2 {
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin: 14px 0 3px;
+}
+
+.trending-info h3 {
+    color: #9a7838;
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0 0 12px;
+}
+
+.trending-info p {
+    color: #65756a;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 5px;
+}
+
+.trending-note {
+    background-color: #edf2eb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 50px;
+    color: #365b49;
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
+.contact {
+    width: 90%;
+    max-width: 1100px;
+    margin: 55px auto;
+    text-align: center;
+}
+
+.contact h1 {
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.contact-intro {
+    color: #65756a;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    text-align: left;
+}
+
+.contact-form {
+    width: 60%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form h2,
+.contact-info h2 {
+    font-size: 35px;
+    color: #214d3b;
+    font-family: Georgia, serif;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.contact-form p {
+    color: #65756a;
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.googleformtn {
+    background-color: #214d3b;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 12px;
+}
+
+.googleformtn:hover {
+    background-color: #b18a42;
+}
+
+.contact-info {
+    width: 40%;
+    background-color: #edf2eb;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.contact-info p {
+    color: #65756a;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.contact-detail {
+    margin-top: 25px;
+}
+
+.contact-detail h3 {
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.contact-note {
+    background-color: #edf2eb;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+.contact-note h2 {
+    color: #214d3b;
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+.contact-note p {
+    color: #65756a;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.contact-form .contact {
+    font-size: 25px;
+    width: auto;
+    font-weight: bold;
+    color: #3c6452;
+    margin-top: 10px;
+}
+
+.contact-form h1 {
+    font-size: xx-large;
+    margin-bottom: 10px;
+}
